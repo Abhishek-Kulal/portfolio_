@@ -1,0 +1,83 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #eef2f3;
+}
+
+header {
+    background: linear-gradient(90deg, #290450, #145cda);
+    color: white;
+    text-align: center;
+    padding: 2.5rem 0 1.2rem 0;
+    animation: fadeInDown 5s;
+}
+
+header nav {
+    margin-top: 1rem;
+}
+
+header nav a {
+    color: #fff;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #ffd947;
+}
+
+section {
+    background: white;
+    margin: 2rem auto;
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    max-width: 680px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.09);
+    animation: fadeInUp 5s;
+}
+
+h2 {
+    color: #2575fc;
+}
+
+.project-card {
+    background: #f0f8ff;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    transition: transform 0.22s, box-shadow 0.22s;
+    animation: bounceIn 1s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 24px rgba(37,117,252,0.15);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #dff9fb;
+    color: #555;
+    margin-top: 2rem;
+    font-size: 1rem;
+}
+
+
+@keyframes fadeInDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0.95); opacity: 0; }
+    60% { transform: scale(1.02); opacity: 0.6; }
+    100% { transform: scale(1); opacity: 1; }
+}
